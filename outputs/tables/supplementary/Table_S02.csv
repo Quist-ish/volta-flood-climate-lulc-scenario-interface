@@ -1,0 +1,17 @@
+﻿Model,Historical rank,Projection role
+IPSL-CM6A-LR,1,Retained ensemble
+INM-CM5-0,2,Retained ensemble
+CanESM5,3,Retained ensemble
+ACCESS-ESM1-5,4,Retained ensemble
+ACCESS-CM2,5,Retained ensemble
+TaiESM1,6,Retained ensemble
+MIROC6,7,Retained ensemble
+EC-Earth3,8,Uncertainty expansion
+MPI-ESM1-2-LR,9,Uncertainty expansion
+MRI-ESM2-0,10,Uncertainty expansion
+GFDL-ESM4,11,Uncertainty expansion
+CNRM-CM6-1,12,Uncertainty expansion
+MIROC-ES2L,13,Uncertainty expansion
+IITM-ESM,14,Sensitivity only
+INM-CM4-8,15,Sensitivity only
+CMCC-CM2-SR5,16,Sensitivity only

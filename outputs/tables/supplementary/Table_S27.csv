@@ -1,0 +1,5 @@
+﻿Set,Cells,Definition,Where cells drop out,Used for
+GRDC intersection,623,0.25° NEX cells intersecting the GRDC basin polygon,—,Area weights
+Historical modeling,622,Cells with complete predictors and labels in event years,One cell excluded in the original preprocessing,"Model fitting and evaluation (Sects. 2.3, 3.1)"
+Future support,619,Cells with complete future climate and Hou LULC fractions,Three cells without complete future climate–LULC support,Factorial attribution (Sects. 3.2–3.6)
+DEM-derived basin,594,Cells intersecting the GLO-90 basin delineated to the Volta estuary,29 boundary and coastal-fringe cells with small GRDC intersections; reservoirs and the regulated main stem to the estuary are retained,"Independent checks and replicate experiment (Sects. 2.4, 3.7–3.9)"

@@ -1,0 +1,85 @@
+﻿Variant,Rule,Product,SSP,Positive,ΔC,ΔL,ΔI,Combined,Climate share
+Reference (any flooded pixel),Additive,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0396,-0.0069,-0.0044,+0.0290,77
+Reference (any flooded pixel),Additive,EC-Earth3-Veg,SSP5-8.5,7/7,+0.0493,-0.0045,-0.0040,+0.0427,77
+Reference (any flooded pixel),Additive,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0396,-0.0005,+0.0008,+0.0399,96
+Reference (any flooded pixel),Additive,MPI-ESM1-2-HR,SSP5-8.5,7/7,+0.0493,-0.0013,+0.0010,+0.0469,92
+Reference (any flooded pixel),Composition-preserving,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0396,-0.0003,+0.0001,+0.0398,99
+Reference (any flooded pixel),Composition-preserving,EC-Earth3-Veg,SSP5-8.5,7/7,+0.0493,+0.0055,-0.0019,+0.0534,84
+Reference (any flooded pixel),Composition-preserving,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0396,+0.0003,-0.0002,+0.0396,98
+Reference (any flooded pixel),Composition-preserving,MPI-ESM1-2-HR,SSP5-8.5,7/7,+0.0493,+0.0014,-0.0007,+0.0490,92
+Reference (any flooded pixel),Direct,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0396,-0.0075,-0.0029,+0.0294,80
+Reference (any flooded pixel),Direct,EC-Earth3-Veg,SSP5-8.5,7/7,+0.0493,-0.0035,-0.0031,+0.0427,84
+Reference (any flooded pixel),Direct,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0396,-0.0091,+0.0007,+0.0290,79
+Reference (any flooded pixel),Direct,MPI-ESM1-2-HR,SSP5-8.5,7/7,+0.0493,-0.0077,+0.0011,+0.0402,82
+Out-of-fold isotonic recalibration,Additive,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0281,+0.0086,-0.0018,+0.0352,71
+Out-of-fold isotonic recalibration,Additive,EC-Earth3-Veg,SSP5-8.5,7/7,+0.0369,+0.0141,-0.0021,+0.0460,65
+Out-of-fold isotonic recalibration,Additive,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0281,+0.0046,+0.0022,+0.0349,80
+Out-of-fold isotonic recalibration,Additive,MPI-ESM1-2-HR,SSP5-8.5,7/7,+0.0369,+0.0049,+0.0036,+0.0442,79
+Out-of-fold isotonic recalibration,Composition-preserving,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0281,+0.0067,+0.0019,+0.0367,76
+Out-of-fold isotonic recalibration,Composition-preserving,EC-Earth3-Veg,SSP5-8.5,7/7,+0.0369,+0.0115,+0.0014,+0.0492,74
+Out-of-fold isotonic recalibration,Composition-preserving,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0281,+0.0022,+0.0021,+0.0328,86
+Out-of-fold isotonic recalibration,Composition-preserving,MPI-ESM1-2-HR,SSP5-8.5,7/7,+0.0369,+0.0024,+0.0028,+0.0404,87
+Out-of-fold isotonic recalibration,Direct,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0281,+0.0188,+0.0015,+0.0478,58
+Out-of-fold isotonic recalibration,Direct,EC-Earth3-Veg,SSP5-8.5,7/7,+0.0369,+0.0217,+0.0009,+0.0576,59
+Out-of-fold isotonic recalibration,Direct,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0281,+0.0058,+0.0012,+0.0345,79
+Out-of-fold isotonic recalibration,Direct,MPI-ESM1-2-HR,SSP5-8.5,7/7,+0.0369,+0.0059,+0.0031,+0.0428,80
+Label ≥0.1% of cell flooded,Additive,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0275,+0.0001,-0.0030,+0.0264,91
+Label ≥0.1% of cell flooded,Additive,EC-Earth3-Veg,SSP5-8.5,7/7,+0.0301,-0.0044,-0.0017,+0.0266,75
+Label ≥0.1% of cell flooded,Additive,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0275,-0.0046,+0.0020,+0.0245,81
+Label ≥0.1% of cell flooded,Additive,MPI-ESM1-2-HR,SSP5-8.5,6/7,+0.0301,-0.0079,+0.0022,+0.0223,75
+Label ≥0.1% of cell flooded,Composition-preserving,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0275,+0.0007,+0.0013,+0.0289,94
+Label ≥0.1% of cell flooded,Composition-preserving,EC-Earth3-Veg,SSP5-8.5,7/7,+0.0301,+0.0043,+0.0007,+0.0352,84
+Label ≥0.1% of cell flooded,Composition-preserving,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0275,-0.0003,+0.0003,+0.0271,98
+Label ≥0.1% of cell flooded,Composition-preserving,MPI-ESM1-2-HR,SSP5-8.5,7/7,+0.0301,-0.0029,+0.0014,+0.0271,86
+Label ≥0.1% of cell flooded,Direct,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0275,-0.0049,+0.0001,+0.0241,83
+Label ≥0.1% of cell flooded,Direct,EC-Earth3-Veg,SSP5-8.5,7/7,+0.0301,-0.0051,+0.0044,+0.0293,75
+Label ≥0.1% of cell flooded,Direct,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0275,+0.0056,+0.0029,+0.0370,78
+Label ≥0.1% of cell flooded,Direct,MPI-ESM1-2-HR,SSP5-8.5,7/7,+0.0301,+0.0032,+0.0034,+0.0358,79
+Label ≥1% of cell flooded,Additive,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0115,+0.0055,+0.0046,+0.0210,55
+Label ≥1% of cell flooded,Additive,EC-Earth3-Veg,SSP5-8.5,7/7,+0.0091,-0.0027,+0.0077,+0.0156,43
+Label ≥1% of cell flooded,Additive,MPI-ESM1-2-HR,SSP2-4.5,6/7,+0.0115,-0.0087,+0.0029,+0.0056,50
+Label ≥1% of cell flooded,Additive,MPI-ESM1-2-HR,SSP5-8.5,3/7,+0.0091,-0.0133,+0.0018,-0.0024,34
+Label ≥1% of cell flooded,Composition-preserving,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0115,+0.0025,+0.0018,+0.0159,72
+Label ≥1% of cell flooded,Composition-preserving,EC-Earth3-Veg,SSP5-8.5,7/7,+0.0091,+0.0049,+0.0026,+0.0159,53
+Label ≥1% of cell flooded,Composition-preserving,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0115,+0.0007,+0.0004,+0.0127,92
+Label ≥1% of cell flooded,Composition-preserving,MPI-ESM1-2-HR,SSP5-8.5,6/7,+0.0091,-0.0035,+0.0007,+0.0052,63
+Label ≥1% of cell flooded,Direct,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0115,-0.0022,-0.0027,+0.0074,73
+Label ≥1% of cell flooded,Direct,EC-Earth3-Veg,SSP5-8.5,6/7,+0.0091,-0.0024,-0.0003,+0.0042,65
+Label ≥1% of cell flooded,Direct,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0115,+0.0089,+0.0023,+0.0233,49
+Label ≥1% of cell flooded,Direct,MPI-ESM1-2-HR,SSP5-8.5,7/7,+0.0091,+0.0080,+0.0017,+0.0180,50
+Observation-support screening,Additive,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0288,+0.0149,-0.0051,+0.0417,60
+Observation-support screening,Additive,EC-Earth3-Veg,SSP5-8.5,7/7,+0.0312,+0.0147,-0.0063,+0.0432,62
+Observation-support screening,Additive,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0288,-0.0035,+0.0015,+0.0256,86
+Observation-support screening,Additive,MPI-ESM1-2-HR,SSP5-8.5,6/7,+0.0312,-0.0072,+0.0014,+0.0266,78
+Observation-support screening,Composition-preserving,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0288,+0.0056,-0.0009,+0.0335,81
+Observation-support screening,Composition-preserving,EC-Earth3-Veg,SSP5-8.5,7/7,+0.0312,+0.0081,-0.0036,+0.0360,76
+Observation-support screening,Composition-preserving,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0288,+0.0007,-0.0006,+0.0289,95
+Observation-support screening,Composition-preserving,MPI-ESM1-2-HR,SSP5-8.5,7/7,+0.0312,-0.0013,-0.0006,+0.0280,93
+Observation-support screening,Direct,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0288,+0.0231,-0.0055,+0.0464,50
+Observation-support screening,Direct,EC-Earth3-Veg,SSP5-8.5,7/7,+0.0312,+0.0189,-0.0059,+0.0447,57
+Observation-support screening,Direct,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0288,-0.0025,+0.0004,+0.0261,91
+Observation-support screening,Direct,MPI-ESM1-2-HR,SSP5-8.5,6/7,+0.0312,-0.0077,+0.0010,+0.0227,78
+Regulated cells excluded,Additive,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0276,-0.0054,-0.0053,+0.0170,68
+Regulated cells excluded,Additive,EC-Earth3-Veg,SSP5-8.5,6/7,+0.0338,-0.0085,-0.0060,+0.0205,69
+Regulated cells excluded,Additive,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0276,-0.0011,+0.0011,+0.0273,91
+Regulated cells excluded,Additive,MPI-ESM1-2-HR,SSP5-8.5,6/7,+0.0338,-0.0064,+0.0017,+0.0283,81
+Regulated cells excluded,Composition-preserving,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0276,-0.0013,-0.0006,+0.0257,93
+Regulated cells excluded,Composition-preserving,EC-Earth3-Veg,SSP5-8.5,6/7,+0.0338,-0.0054,-0.0030,+0.0266,79
+Regulated cells excluded,Composition-preserving,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0276,-0.0007,-0.0003,+0.0262,96
+Regulated cells excluded,Composition-preserving,MPI-ESM1-2-HR,SSP5-8.5,6/7,+0.0338,-0.0052,+0.0000,+0.0288,82
+Regulated cells excluded,Direct,EC-Earth3-Veg,SSP2-4.5,6/7,+0.0276,-0.0158,-0.0076,+0.0068,57
+Regulated cells excluded,Direct,EC-Earth3-Veg,SSP5-8.5,6/7,+0.0338,-0.0145,-0.0075,+0.0115,61
+Regulated cells excluded,Direct,MPI-ESM1-2-HR,SSP2-4.5,6/7,+0.0276,-0.0185,-0.0017,+0.0067,57
+Regulated cells excluded,Direct,MPI-ESM1-2-HR,SSP5-8.5,5/7,+0.0338,-0.0229,-0.0001,+0.0089,57
+Gradient-boosting learner,Additive,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0555,-0.0348,+0.0203,+0.0412,48
+Gradient-boosting learner,Additive,EC-Earth3-Veg,SSP5-8.5,6/7,+0.0657,-0.0534,+0.0475,+0.0432,36
+Gradient-boosting learner,Additive,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0555,-0.0072,+0.0005,+0.0455,85
+Gradient-boosting learner,Additive,MPI-ESM1-2-HR,SSP5-8.5,7/7,+0.0657,-0.0186,+0.0024,+0.0438,66
+Gradient-boosting learner,Composition-preserving,EC-Earth3-Veg,SSP2-4.5,7/7,+0.0555,-0.0025,-0.0040,+0.0487,89
+Gradient-boosting learner,Composition-preserving,EC-Earth3-Veg,SSP5-8.5,7/7,+0.0657,-0.0028,+0.0047,+0.0635,88
+Gradient-boosting learner,Composition-preserving,MPI-ESM1-2-HR,SSP2-4.5,7/7,+0.0555,+0.0004,-0.0026,+0.0530,95
+Gradient-boosting learner,Composition-preserving,MPI-ESM1-2-HR,SSP5-8.5,7/7,+0.0657,-0.0015,+0.0051,+0.0595,89
+Gradient-boosting learner,Direct,EC-Earth3-Veg,SSP2-4.5,0/7,+0.0555,-0.0922,-0.0069,-0.0455,35
+Gradient-boosting learner,Direct,EC-Earth3-Veg,SSP5-8.5,1/7,+0.0657,-0.0812,+0.0067,-0.0217,41
+Gradient-boosting learner,Direct,MPI-ESM1-2-HR,SSP2-4.5,6/7,+0.0555,-0.0294,+0.0015,+0.0277,64
+Gradient-boosting learner,Direct,MPI-ESM1-2-HR,SSP5-8.5,6/7,+0.0657,-0.0229,+0.0107,+0.0407,63

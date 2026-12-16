@@ -1,0 +1,4 @@
+﻿Label definition,"`Positives, n",ROC-AUC median,ROC-AUC range,PR skill median
+Any flooded pixel (as in model),517,0.909,0.842–0.951,0.410
+≥0.1% of cell flooded,349,0.920,0.887–0.969,0.420
+≥1% of cell flooded,169,0.949,0.917–0.970,0.539

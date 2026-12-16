@@ -1,0 +1,19 @@
+﻿Source/product,Resolution,Analytical role
+"GRDC Major River Basins (GRDC, 2020)",Vector,Basin geometry; area weights
+"CHIRPS v2 (Funk et al., 2015)","0.05°, daily","Rainfall predictors, 1985–2014; 2015–2025 transfer check"
+"ERA5-Land (Muñoz-Sabater et al., 2021)",0.1°,Temperature evaluation of climate models
+"CRU TS v4.09 (Harris et al., 2020)","0.5°, monthly",Climate-model screening
+"NEX-GDDP-CMIP6 v2.0 (Thrasher et al., 2022)","0.25°, daily","Future forcing: seven models, SSP2-4.5 and SSP5-8.5, 2021–2040, 2041–2060, 2081–2100"
+"Global Flood Database (Tellman et al., 2021)",250 m,"Cell-year labels for 2001, 2003, 2006, 2007, 2009, 2010 and 2018"
+"JRC Global Surface Water (Pekel et al., 2016)",30 m,Permanent-water mask
+"MERIT Hydro (Yamazaki et al., 2019)",~90 m,"HAND, elevation, slope, upstream area"
+"MODIS MCD12Q1 v061 (Friedl and Sulla-Menashe, 2022)","500 m, annual",LULC predictors; 2015 baseline; 2020 validation
+Hou et al. (2022) SSP-linked LULC,"1 km, 5-yearly",Future LULC; Direct-Hou test; 2020 check
+"WorldPop 2020 (Bondarenko et al., 2020)",~100 m,Fixed-current exposure
+"DAHITI Lake Volta (Schwatke et al., 2015)",Altimetry series,"Reservoir-level context, 2015–2025"
+"UNOSAT Sentinel-1 2023 (United Nations Satellite Centre, 2023)",Vector,Independent event check
+"GFD v1.4 event rasters (Tellman et al., 2021)†",250 m,Rebuilt labels; flooded fraction; duration
+"PERSIANN-CDR (Ashouri et al., 2015)†","0.25°, daily",Replicate rainfall; evaluation of NEX extremes
+"Copernicus GLO-90 DEM (European Space Agency, 2021)†",~90 m,Basin delineation; replicate terrain; regulated cells
+"ESA WorldCover 2020 (Zanaga et al., 2021)†",10 m,Replicate land cover; open water
+"ERA5 via ARCO-ERA5 (Hersbach et al., 2020; Carver and Merose, 2023)†","0.25° (used at 1°), hourly",WAM-2layers moisture tracking

@@ -1,18 +1,45 @@
 cff-version: 1.2.0
-message: "If you reuse these materials, cite the associated study and the public research archive where available."
-title: "Reproducibility materials for the Volta Basin climate–landscape flood-occurrence study"
+message: "If you use this repository, please cite the accompanying Volta Basin flood-occurrence manuscript and this software/data release."
+title: "When does omitting land-cover harmonization reverse projected flood-occurrence changes? A controlled attribution experiment in the Volta Basin"
 type: software
-authors:
-  - family-names: Quist
-    given-names: Ishmeal
-    orcid: "https://orcid.org/0009-0009-0739-0359"
-version: 1.1.0
-date-released: 2026-10-13
+version: 1.1.0-rc.1
 repository-code: "https://github.com/Quist-ish/volta-flood-climate-lulc-scenario-interface"
-license: MIT
+authors:
+ - family-names: Quist
+   given-names: Ishmeal
+   orcid: "https://orcid.org/0009-0009-0739-0359"
+ - family-names: Bi
+   given-names: Shuoben
+   orcid: "https://orcid.org/0009-0002-8650-4930"
+ - family-names: Yeboah
+   given-names: Emmanuel
+   orcid: "https://orcid.org/0000-0003-3838-6837"
+ - family-names: Sarfo
+   given-names: Isaac
+   orcid: "https://orcid.org/0000-0002-6914-5764"
+ - family-names: Ogunrinde
+   given-names: Akinwale T.
+   orcid: "https://orcid.org/0000-0002-7988-6291"
+ - family-names: Mensah
+   given-names: Augustine O. K. N.
+   orcid: "https://orcid.org/0009-0004-5344-4526"
+ - family-names: Oduro
+   given-names: Collins
+   orcid: "https://orcid.org/0000-0001-5822-9105"
+ - family-names: Darko
+   given-names: George
+   orcid: "https://orcid.org/0009-0005-7166-2073"
+ - family-names: Evi
+   given-names: Millicent
+   orcid: "https://orcid.org/0009-0003-8354-7094"
+ - family-names: Quist
+   given-names: Benjamin Nana Yaw
+   orcid: "https://orcid.org/0009-0004-1846-672X"
 keywords:
-  - Volta Basin
-  - flood occurrence
-  - CMIP6
-  - land-cover translation
-  - counterfactual decomposition
+ - Volta Basin
+ - flood occurrence
+ - land-cover harmonization
+ - climate attribution
+ - CMIP6
+ - reservoir regulation
+ - moisture tracking
