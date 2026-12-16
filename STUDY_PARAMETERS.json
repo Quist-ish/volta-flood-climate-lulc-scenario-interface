@@ -1,13 +1,24 @@
 {
-  "study_title": "Future land-cover translation can reverse the modeled climate–landscape attribution of flood occurrence in the transboundary Volta Basin",
-  "analytical_domain_area_km2_rounded": 410992,
-  "grid_cells_intersecting_domain": 623,
-  "historical_model_cells": 622,
-  "historical_cell_years": 4354,
-  "historical_positive_labels": 520,
-  "future_common_support_cells": 619,
-  "predictor_count": 15,
-  "retained_climate_models": [
+  "study_title": "When does omitting land-cover harmonization reverse projected flood-occurrence changes? A controlled attribution experiment in the Volta Basin",
+  "study_area": "Transboundary Volta River Basin, West Africa",
+  "analytical_domain": {
+    "grdc_grid_cells_intersecting": 623,
+    "historical_model_cells": 622,
+    "historical_cell_years": 4354,
+    "future_common_support_cells": 619,
+    "independent_dem_basin_cells": 594,
+    "predictors": 15
+  },
+  "historical_event_years": [
+    2001,
+    2003,
+    2006,
+    2007,
+    2009,
+    2010,
+    2018
+  ],
+  "retained_cmip6_models": [
     "IPSL-CM6A-LR",
     "INM-CM5-0",
     "CanESM5",
@@ -20,31 +31,37 @@
     "SSP2-4.5",
     "SSP5-8.5"
   ],
-  "future_periods": [
+  "main_attribution_periods": [
     {
       "period": "2021–2040",
-      "status": "direct"
+      "status": "directly evaluated with frozen model"
     },
     {
       "period": "2041–2060",
-      "status": "direct"
-    },
-    {
-      "period": "2061–2080",
-      "status": "estimated interpolation–emulation"
+      "status": "directly evaluated with frozen model"
     },
     {
       "period": "2081–2100",
-      "status": "direct"
+      "status": "directly evaluated with frozen model"
     }
   ],
-  "four_states": {
-    "C0L0": "historical climate / LULC",
+  "supplementary_only_period": {
+    "period": "2061–2080*",
+    "status": "interpolation–emulation estimate; not part of the main attribution conclusions"
+  },
+  "counterfactual_states": {
+    "C0L0": "historical climate / historical LULC",
     "C1L0": "future climate / historical LULC",
     "C0L1": "historical climate / future LULC",
-    "C1L1": "future climate / LULC"
+    "C1L1": "future climate / future LULC"
   },
-  "archived_closure_max_abs_error": 1.1102230246251565e-16,
-  "manuscript_reported_zenodo_doi": "10.5281/zenodo.22713203",
-  "version": "1.1.0"
+  "primary_model_status": "Frozen primary random-forest artifact is not included in the supplied archives.",
+  "primary_prediction_status": "Full primary RAW and Direct-Hou cell-level factorial prediction archives are not included in the supplied archives.",
+  "available_sensitivity_archive": {
+    "file": "data/analysis_ready/CAP500_FACTORIAL_PREDICTIONS.csv.gz",
+    "rows_expected": 103992,
+    "meaning": "CAP500 precipitation-tail sensitivity predictions; not a substitute for RAW or full Direct-Hou predictions."
+  },
+  "reproducibility_status": "Partial public review candidate: archived CAP500 checks, source scripts, clean notebooks and reference table exports. Additional data/figure files are withheld pending licence review. Primary RAW/Direct-Hou reproduction is unavailable.",
+  "release_candidate": "1.1.0-rc.1"
 }

@@ -23,7 +23,7 @@ q["area"]=q.cell_id.map(area)
 columns=["dC","dL","dI","combined"]
 def summarize(x):
     return pd.Series({k:np.average(x[k],weights=x.area) for k in columns})
-m=q.groupby(["climate_model","scenario","period"]).apply(summarize)
+m=q.groupby(["climate_model","scenario","period"])[columns+["area"]].apply(summarize)
 m.to_csv(OUT/"CAP500_model_level_direct_periods.csv")
 h=m.groupby(["scenario","period"]).median()
 total=h.dC.abs()+h.dL.abs()+h.dI.abs()

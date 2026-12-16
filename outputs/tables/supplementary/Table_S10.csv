@@ -1,0 +1,13 @@
+﻿Period,Predictor,Family,Weighted SHAP gap,Absolute share (%)
+2021–2040,Shrub/savanna/grass fraction,LULC,−0.003735,24.5
+2021–2040,SDII,Climate,−0.003173,20.8
+2021–2040,R20mm,Climate,+0.001731,11.4
+2021–2040,Elevation,Static,−0.001531,10.0
+2041–2060,Shrub/savanna/grass fraction,LULC,−0.008037,38.8
+2041–2060,R20mm,Climate,+0.003015,14.6
+2041–2060,SDII,Climate,−0.002334,11.3
+2041–2060,Elevation,Static,−0.001644,7.9
+2081–2100,Shrub/savanna/grass fraction,LULC,−0.009886,27.7
+2081–2100,PRCPTOT,Climate,−0.006202,17.4
+2081–2100,SDII,Climate,−0.006155,17.2
+2081–2100,R10mm,Climate,−0.003158,8.8

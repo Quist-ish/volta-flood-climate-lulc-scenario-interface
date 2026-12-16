@@ -1,0 +1,6 @@
+﻿Evaluation rule,Negatives retained (%),Median ROC-AUC,Median balanced acc.,Median CSI,Sensitivity,Specificity,Median Brier
+All GFD-derived labels,100.0,0.897,0.733,0.291,0.542,0.909,0.079
+GFD valid ≥25%,71.1,0.914,0.746,0.333,0.542,0.964,0.091
+GFD valid ≥50%,70.2,0.914,0.746,0.333,0.542,0.964,0.092
+GFD valid ≥75%,67.9,0.912,0.745,0.333,0.542,0.958,0.094
+GFD valid ≥90%,63.2,0.912,0.747,0.333,0.542,0.951,0.099

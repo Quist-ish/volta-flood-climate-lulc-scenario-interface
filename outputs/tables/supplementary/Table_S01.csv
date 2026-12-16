@@ -1,0 +1,14 @@
+﻿Source/product,Variable/product,Native/source resolution,Historical reference/baseline,Future use,Analytical role
+Global Runoff Data Centre (GRDC) Major River Basins,Basin geometry,Vector,Static,—,Locked analytical domain
+CHIRPS v2,Daily precipitation,0.05°,1985–2014; retained event years,Observation-based transfer baseline; 2015–2025 verification,Historical rainfall predictors; post-baseline transfer validation
+"ERA5-Land (fifth-generation ECMWF reanalysis, land component; ECMWF, European Centre for Medium-Range Weather Forecasts)",2-m temperature,0.1°,1985–2014,—,Independent historical temperature evaluation
+Climatic Research Unit Time Series (CRU TS) v4.09,Monthly precipitation,0.5°,1985–2014,—,Auxiliary pre-projection Coupled Model Intercomparison Project Phase 6 (CMIP6) screening only
+NASA Earth Exchange Global Daily Downscaled Projections (NEX-GDDP-CMIP6) v2.0,Daily CMIP6 climate,0.25°,1985–2014 screening,"Shared Socioeconomic Pathways (SSPs) SSP2-4.5/SSP5-8.5; 2021–2040, 2041–2060, 2081–2100; 2061–2080 estimated (Sect. S15)",Future climate forcing; 2015–2025 source-model/transfer evaluation
+Global Flood Database (GFD),MODIS-derived event inundation,250 m,"Retained event years: 2001, 2003, 2006, 2007, 2009, 2010, 2018",—,Historical cell-year occurrence labels
+Joint Research Centre (JRC) Global Surface Water,Permanent-water mask,30 m,Historical,Static,Permanent-water exclusion
+Multi-Error-Removed Improved-Terrain (MERIT) Hydro,"height above nearest drainage (HAND), elevation, upstream area; slope derived",3 arc-sec (~90 m),Static,Static,Hydro-topographic predictors
+MODIS MCD12Q1 v061,Annual LULC fractions,500 m,Annual retained event years; 2015 L0 reference,2015 L0 state; 2020 observed-match validation,Historical event-year LULC predictors; future feature domain; LULC validation target
+Hou et al. LULC,SSP-linked LULC fractions,"1 km, 5-year",2015 reference,"2025–2040, 2045–2060, 2085–2100 map averages (5-yearly maps within each climate window); 2020 translation rule check",Future LULC signal + Direct-Hou sensitivity; observed-overlap translation rule evaluation
+WorldPop 2020,Population counts,3 arc-sec (~100 m),2020,Held fixed,Fixed-current exposure
+DAHITI Lake Volta,Satellite-altimetry water-level time series,Virtual-station time series,2015–2025 observational context,—,Independent reservoir/hydrological context
+UNOSAT Sentinel-1 2023 flood analysis,Satellite-detected flood extent and analysis footprint,Vector polygons derived from Sentinel-1,23 October 2023 independent event,—,Local independent observed-event spatial case check

@@ -1,0 +1,15 @@
+﻿Predictor set / model,ROC-AUC median (range),PR skill median
+Terrain,0.920 (0.882–0.967),0.604
+Land cover,0.920 (0.893–0.973),0.593
+Terrain + land cover,0.931 (0.889–0.969),0.591
+Rainfall + terrain,0.871 (0.813–0.925),0.350
+Rainfall + land cover,0.869 (0.801–0.950),0.459
+Rainfall + terrain + land cover,0.909 (0.842–0.951),0.410
+"As above, land cover permuted within HAND × upstream-area strata",0.897 (0.805–0.943),0.384
+Without regulated cells: rainfall + terrain,0.884 (0.772–0.961),0.328
+Without regulated cells: rainfall + terrain + land cover,0.931 (0.846–0.977),0.428
+"Logistic regression (cropland, per SD)",Odds ratio (95% interval),p
+Year fixed effects,1.06 (0.90–1.25),0.46
++ rainfall indices,1.14 (0.97–1.33),0.11
++ rainfall and terrain,1.14 (0.97–1.33),0.12
+"Without regulated cells, full controls",1.17 (0.93–1.47),0.18
